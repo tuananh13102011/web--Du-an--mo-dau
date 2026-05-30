@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+    body{
+    margin:0;
+    overflow:hidden;
+    height:100vh;
+    background: radial-gradient(circle at bottom,
+    #1b2735 0%,
+    #090a0f 100%);
+}
+
+/* Sao */
+.star{
+    position:absolute;
+    width:2px;
+    height:2px;
+    background:white;
+    border-radius:50%;
+    animation: twinkle 3s infinite;
+}
+
+@keyframes twinkle{
+    0%,100%{opacity:0.2;}
+    50%{opacity:1;}
+}
+
+/* Tinh vân */
+.nebula{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(100px);
+    opacity:0.5;
+    animation: float 20s infinite alternate;
+}
+
+.nebula1{
+    width:400px;
+    height:400px;
+    background:#6a00ff;
+    top:-100px;
+    left:-100px;
+}
+
+.nebula2{
+    width:350px;
+    height:350px;
+    background:#00d4ff;
+    bottom:-100px;
+    right:-100px;
+}
+
+.nebula3{
+    width:300px;
+    height:300px;
+    background:#ff00aa;
+    top:40%;
+    left:50%;
+}
+
+@keyframes float{
+    from{
+        transform:translate(0,0);
+    }
+    to{
+        transform:translate(100px,50px);
+    }
+}
+    </style>
+<h1 style="text-align: center;font-size: 50px; color:antiquewhite;">
+    Đam mê và sở thích của tôi
+</h1>
+<ul style="width: 200px;font-size:20px;color:#00ffff; margin: 0 auto;">
+    <li>💻 Học code</li>
+    <li>🏀 Bóng rổ</li>
+    <li>🎵 Nghe nhạc</li>
+    <li>🎮 Chơi game</li>
+</ul>
+<form style="text-align: center; color:blanchedalmond;">
+    <p style="text-align: center; font-size: 30px;">Tác giả </p>
+    <p>Tên:Tạ Tuấn Anh</p>
+    <p>Lớp:9C</p>
+    <p>Lời nhắn:Chúc các bạn sức khỏe và thành công ❤️</p>
+   <button onclick="taoTraiTim()">❤️ love ❤️</button>
+   <script>
+    for(let i=0;i<300;i++){
+    let star=document.createElement("div");
+    star.className="star";
+
+    star.style.left=Math.random()*100+"vw";
+    star.style.top=Math.random()*100+"vh";
+
+    let size=Math.random()*3+1;
+    star.style.width=size+"px";
+    star.style.height=size+"px";
+
+    star.style.animationDelay=Math.random()*3+"s";
+
+    document.body.appendChild(star);
+}
+   </script>
+</form>
+<h1 style="text-align: center; font-size: 30px;color:gold">Liên Hệ với tôi qua</h1>
+<div style="text-align: center;font-size:30px; color:rgb(46, 196, 40);"> 
+<a href="https://www.facebook.com/?locale=vi_VN" target="_blank">Facebook</a>
+</div>
+<h1></h1>
+<div style="text-align: center; font-size: 20 px;"> 
+   <a href=" https://tuananh13102011.github.io/Web--TraiTimPro/"> ❤️ Cảm ơn các bạn đã theo dõi ❤️</a>
+</div>
+<h1></h1>
+<div style="text-align: center; font-size: 30px;">
+<img src="avt.jfif" alt="Ảnh đại diện" style="width: 200px; height: auto;">
+</div>
+</html>
